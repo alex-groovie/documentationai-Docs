@@ -1,0 +1,173 @@
+---
+title: Getting Started with RankRocket
+description: Set up your account and perform your first content analysis to begin optimizing your search strategy in minutes.
+---
+
+## Prerequisites
+
+Before diving in, ensure you have:
+
+<Callout kind="info">
+
+- A Google or email account for sign-up
+- Access to competitor URLs you want to analyze (e.g., top-ranking pages for `{`best wireless earbuds`}`)
+- Basic familiarity with SEO keywords and content strategies
+
+</Callout>
+
+## Create and Verify Your Account
+
+Sign up in under 2 minutes and verify to unlock full features.
+
+<Steps>
+  <Step title="Sign Up" icon="user-plus">
+
+    Visit [https://dashboard.example.com](https://dashboard.example.com) and click **Sign Up**.
+
+    Choose **Continue with Google** or enter your email.
+
+  </Step>
+  <Step title="Verify Email" icon="mail">
+
+    Check your inbox for the verification email from RankRocket.
+
+    Click **Verify Email** to activate your account.
+
+  </Step>
+  <Step title="Complete Onboarding" icon="check-circle">
+
+    Log in and complete the quick onboarding quiz about your niche (e.g., tech reviews).
+
+    Set your brand color to `#60ace3` for custom reports.
+
+  </Step>
+</Steps>
+
+## Dashboard Overview
+
+The dashboard provides one-click access to core tools. Familiarize yourself with these sections:
+
+<Columns cols={3}>
+  <Card title="Competitor Analysis" icon="target" href="#competitor-analysis">
+    Scan rival content for gaps and strengths.
+  </Card>
+  <Card title="Trend Predictor" icon="trending-up" href="#trend-predictor">
+    Forecast hot topics in your niche.
+  </Card>
+  <Card title="AI Outline Generator" icon="file-text" href="#outline-generator">
+    Build SEO-optimized outlines instantly.
+  </Card>
+</Columns>
+
+## Run Your First Competitor Analysis
+
+Analyze top competitors to identify content opportunities.
+
+<Steps>
+  <Step title="Enter Keyword" icon="search">
+
+    Navigate to **Competitor Analysis** in the sidebar.
+
+    Input a target keyword like `{`best wireless earbuds 2024`}`.
+
+  </Step>
+  <Step title="Add Competitors" icon="users">
+
+    Paste 3-5 competitor URLs (e.g., `https://www.wirecutter.com/reviews/best-wireless-earbuds/`).
+
+    Click **Analyze**.
+
+  </Step>
+  <Step title="Review Insights" icon="bar-chart-3">
+
+    Explore the report: readability scores, keyword density, and missing topics.
+
+    Export as PDF for your team.
+
+  </Step>
+</Steps>
+
+<Callout kind="tip">
+
+  Start with 3 competitors for focused insights. Analysis completes in `<60` seconds.
+
+</Callout>
+
+## Generate Your First Content Outline
+
+Use AI to create a comprehensive outline based on your analysis.
+
+<Tabs>
+  <Tab title="Dashboard UI" icon="monitor">
+
+    <Steps>
+      <Step title="Select Template">
+
+        Go to **AI Outline Generator**.
+
+        Choose **Blog Post** or **Product Review**.
+
+      </Step>
+      <Step title="Input Data" icon="upload">
+
+        Paste your keyword and analysis insights.
+
+        Click **Generate Outline**.
+
+      </Step>
+    </Steps>
+
+  </Tab>
+  <Tab title="API Integration" icon="code">
+
+    For programmatic access:
+
+````jsx
+<CodeGroup tabs="JavaScript,Python">
+  ```javascript
+  const response = await fetch('https://api.example.com/v1/outlines', {
+    method: 'POST',
+    headers: { 'Authorization': 'Bearer YOUR_API_KEY', 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      keyword: 'best wireless earbuds 2024',
+      competitors: ['https://www.wirecutter.com/...']
+    })
+  });
+  const outline = await response.json();
+  console.log(outline.sections);
+  ```
+  ```python
+  import requests
+
+  response = requests.post(
+      'https://api.example.com/v1/outlines',
+      headers={'Authorization': 'Bearer YOUR_API_KEY'},
+      json={'keyword': 'best wireless earbuds 2024', 'competitors': ['https://www.wirecutter.com/...']}
+  )
+  outline = response.json()
+  print(outline['sections'])
+  ```
+</CodeGroup>
+````
+
+    Replace `YOUR_API_KEY` with your token from dashboard settings.
+
+  </Tab>
+</Tabs>
+
+## Next Steps
+
+<Columns cols={2}>
+  <Card title="Dive Deeper" icon="book-open" href="/introduction">
+    Explore advanced features like trend prediction.
+  </Card>
+  <Card title="API Authentication" icon="key" href="/authentication">
+    Set up secure API access for automation.
+  </Card>
+</Columns>
+
+<Callout kind="success">
+
+  Congratulations! You've completed your first RankRocket workflow. Monitor your first outline's performance and iterate.
+
+</Callout>

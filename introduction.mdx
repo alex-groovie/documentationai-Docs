@@ -1,0 +1,108 @@
+---
+title: Introduction to RankRocket/ContentIQ
+description: Discover how RankRocket/ContentIQ, an AI-driven platform, empowers you to outperform competitors in search rankings through content analysis, trend prediction, and AI-assisted writing.
+---
+
+## Overview
+
+RankRocket/ContentIQ revolutionizes your content strategy with AI-powered tools designed to boost search engine rankings. You analyze competitors, predict trending topics, generate detailed content outlines, and leverage an integrated AI Writer to create high-performing articles. The platform processes vast datasets to deliver actionable insights, helping you create content that ranks higher and drives traffic.
+
+Our mission is to democratize SEO success for creators and marketers. No more guessing games—RankRocket/ContentIQ provides data-driven recommendations so you focus on writing, not research.
+
+## Key Features
+
+Explore the core capabilities that set RankRocket/ContentIQ apart.
+
+<Columns cols={2}>
+  <Card title="Competitor Analysis" icon="target" href="#competitor-analysis">
+    Upload a keyword and receive a breakdown of top-ranking pages, including word count, headings, and keyword density.
+  </Card>
+  <Card title="Trend Prediction" icon="trending-up" href="#trend-prediction">
+    Identify emerging topics before they peak, based on real-time search data and social signals.
+  </Card>
+  <Card title="Content Outlines" icon="file-text" href="#outlines">
+    Generate structured outlines optimized for SEO, complete with suggested headings and key phrases.
+  </Card>
+  <Card title="AI Writer" icon="bot" href="#ai-writer">
+    Transform outlines into full drafts with natural, engaging prose tailored to your brand voice.
+  </Card>
+</Columns>
+
+## Benefits for Your Workflow
+
+Tailored advantages for different roles.
+
+<Tabs>
+  <Tab title="Content Creators" icon="edit-3">
+    Save hours on research. You get ready-to-use outlines and AI-generated drafts that match your style, allowing more time for creative refinement.
+  </Tab>
+  <Tab title="Marketers" icon="bar-chart-3">
+    Drive measurable ROI with content proven to rank. Track performance predictions and optimize campaigns based on competitor gaps.
+  </Tab>
+  <Tab title="SEO Specialists" icon="search">
+    Uncover hidden opportunities. The platform reveals what top pages miss, so you target low-competition, high-reward keywords.
+  </Tab>
+</Tabs>
+
+## Quick Start
+
+Get up and running in minutes.
+
+<Steps>
+  <Step title="Sign Up" icon="user-plus">
+    Create your account at `https://dashboard.example.com/register` using your email.
+  </Step>
+  <Step title="Analyze Competitor" icon="zap">
+    Enter a keyword like "best AI tools" to scan top results.
+  </Step>
+  <Step title="Generate Outline" icon="file-plus">
+    Review insights and click "Create Outline" for an SEO-optimized structure.
+  </Step>
+  <Step title="Write with AI" icon="bot">
+    Input your outline and generate a draft. Edit and publish directly.
+  </Step>
+</Steps>
+
+<Callout kind="tip">
+  Begin with a high-volume keyword in your niche. Check your first outline in under 2 minutes.
+</Callout>
+
+## Example API Integration
+
+Integrate RankRocket/ContentIQ into your apps.
+
+<CodeGroup tabs="JavaScript,Python">
+  ```javascript
+  const response = await fetch('https://api.example.com/v1/outlines', {
+    method: 'POST',
+    headers: { 'Authorization': 'Bearer YOUR_API_KEY', 'Content-Type': 'application/json' },
+    body: JSON.stringify({ keyword: 'AI content tools', competitors: 5 })
+  });
+  const outline = await response.json();
+  console.log(outline);
+  ```
+  ```python
+  import requests
+  response = requests.post(
+      'https://api.example.com/v1/outlines',
+      headers={'Authorization': 'Bearer YOUR_API_KEY', 'Content-Type': 'application/json'},
+      json={'keyword': 'AI content tools', 'competitors': 5}
+  )
+  outline = response.json()
+  print(outline)
+  ```
+</CodeGroup>
+
+## Next Steps
+
+<Columns cols={3}>
+  <Card title="Quickstart Guide" icon="rocket" href="/quickstart">
+    Dive into detailed setup and your first project.
+  </Card>
+  <Card title="Authentication" icon="shield" href="/authentication">
+    Secure your API access and manage tokens.
+  </Card>
+  <Card title="API Reference" icon="code" href="/api">
+    Full endpoints for advanced integrations.
+  </Card>
+</Columns>

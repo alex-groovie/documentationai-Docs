@@ -1,0 +1,125 @@
+---
+title: Exploring Core Features
+description: Dive into the essential tools of RankRocket, from predicting trends to leveraging the AI writer for high-quality content creation.
+---
+
+## Overview
+
+RankRocket empowers you to outperform competitors in search rankings with AI-powered tools. You analyze rival strategies, predict trends, build outlines, and generate drafts using the integrated AI writer. These features work together to streamline your content workflow.
+
+<Columns cols={3}>
+  <Card title="Competitor Analysis" icon="target" href="#competitor-analysis">
+    Uncover strengths and gaps in top-ranking content.
+  </Card>
+  <Card title="Trend Prediction" icon="trending-up" href="#trend-prediction">
+    Stay ahead by incorporating emerging topics.
+  </Card>
+  <Card title="Outline Builder" icon="file-text" href="#outline-builder">
+    Create structured plans for SEO-optimized posts.
+  </Card>
+</Columns>
+
+## Analyzing Competitor Content Strategies
+
+Start by entering a target keyword in the dashboard. RankRocket scans top SERP results and extracts key metrics like word count, headings, and featured topics.
+
+<Callout kind="tip">
+  Focus on the top 3-5 competitors for actionable insights. Export reports as CSV for team review.
+</Callout>
+
+Use these steps to get started:
+
+<Steps>
+  <Step title="Enter Keyword" icon="search">
+    Type your main keyword, such as `AI content tools`.
+  </Step>
+  <Step title="Select Competitors" icon="users">
+    Choose from auto-detected top results or add custom URLs.
+  </Step>
+  <Step title="Review Insights" icon="bar-chart">
+    Examine the comparison dashboard for gaps in coverage.
+  </Step>
+</Steps>
+
+## Predicting and Incorporating Trending Topics
+
+RankRocket monitors social signals, Google Trends, and search volume spikes to forecast relevant topics. Integrate them directly into your outlines.
+
+```mermaid
+graph TD
+    A[Input Keyword] --> B[Scan Trends]
+    B --> C[Rank Topics]
+    C --> D[Add to Outline]
+    D --> E[Generate Content]
+```
+
+<Tabs>
+  <Tab title="Real-time" icon="clock">
+    View live trends updating every hour.
+  </Tab>
+  <Tab title="Historical" icon="calendar">
+    Analyze past spikes to predict seasonal content.
+  </Tab>
+</Tabs>
+
+## Building Detailed Content Outlines
+
+Generate hierarchical outlines with SEO recommendations. Customize depth and sections based on competitor data.
+
+<CodeGroup tabs="JSON,Markdown">
+  ```json
+  {
+    "title": "Best AI Content Tools 2024",
+    "sections": [
+      {
+        "heading": "H2: Introduction",
+        "subtopics": ["Market growth", "Key benefits"],
+        "wordCount": 300
+      },
+      {
+        "heading": "H2: Top Tools Comparison",
+        "subtopics": ["RankRocket", "Competitor A", "Competitor B"],
+        "wordCount": 800,
+        "trends": ["AI outlines", "Trend prediction"]
+      }
+    ],
+    "totalWords": 2500,
+    "seoScore": 92
+  }
+  ```
+  ```markdown
+  # Best AI Content Tools 2024
+
+  ## Introduction
+  - Market growth stats
+  - Key benefits of AI tools
+
+  ## Top Tools Comparison
+  - RankRocket features
+  - Competitor A review
+  - Competitor B analysis
+  ```
+</CodeGroup>
+
+## Using the AI Writer for Drafts
+
+Feed your outline into the AI writer to produce full drafts. Adjust tone, length, and style for brand alignment.
+
+<Expandable title="Advanced Prompts" default-open="false">
+  Customize with parameters like `tone="professional"` or `length="2000 words"`. Preview sections before full generation.
+</Expandable>
+
+<Callout kind="success">
+  Generated drafts score `>90%` on SEO checks. Always review for accuracy.
+</Callout>
+
+## Next Steps
+
+<Columns cols={2}>
+  <Card title="Quickstart" icon="rocket" href="/quickstart">
+    Set up your first project.
+  </Card>
+  <Card title="API Integration" icon="code" href="/authentication">
+    Automate workflows programmatically.
+  </Card>
+</Columns>

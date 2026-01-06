@@ -1,0 +1,132 @@
+---
+title: Changelog
+description: Track the latest updates, improvements, and new features released in RankRocket/ContentIQ.
+---
+
+## Recent Updates
+
+RankRocket/ContentIQ continuously evolves to help you dominate search rankings with advanced AI analysis, trend prediction, and content generation. Review the highlights below and upgrade to access the latest capabilities.
+
+<Callout kind="tip">
+  Enable auto-updates in your dashboard at `https://dashboard.example.com/settings` to stay current without manual intervention.
+</Callout>
+
+<Columns cols={3}>
+  <Card title="v1.2.0 Rocket Boost" icon="zap" href="#v1.2.0">
+    Enhanced trend prediction and faster AI outlines.
+  </Card>
+  <Card title="v1.1.0 Trend Master" icon="trending-up" href="#v1.1.0">
+    Improved competitor insights and bug fixes.
+  </Card>
+  <Card title="v1.0.0 Launch" icon="rocket" href="#v1.0.0">
+    Initial release with core AI writer.
+  </Card>
+</Columns>
+
+## v1.2.0 - Rocket Boost
+
+<Update id="v1.2.0" label="2024-10-15" description="v1.2.0" tags={["feature", "improvement"]}>
+  ## New Features
+
+  - Advanced trend prediction now forecasts topics up to 30 days ahead using real-time search data.
+  - AI Writer integrates directly with outlines for one-click content generation.
+  - New competitor gap analysis identifies missing keywords in rival content.
+
+  ## Improvements
+
+  - AI analysis speed increased by 40% for larger datasets.
+  - Enhanced outline templates with SEO scoring previews.
+
+  ## Bug Fixes
+
+  - Fixed outline export failures for long-form content.
+  - Resolved dashboard refresh issues during analysis runs.
+</Update>
+
+## v1.1.0 - Trend Master
+
+<Update id="v1.1.0" label="2024-09-20" description="v1.1.0" tags={["feature", "bugfix"]}>
+  ## New Features
+
+  - Customizable trend filters let you focus on niche markets or regions.
+  - Bulk content outline generation for up to 50 topics at once.
+
+  ## Improvements
+
+  - Competitor content scraping now handles dynamic sites better.
+  - Dashboard visualizations updated with interactive charts.
+
+  ## Bug Fixes
+
+  - Corrected AI Writer token limit errors.
+  - Patched authentication glitches in API integrations.
+</Update>
+
+## v1.0.0 - Official Launch
+
+<Update id="v1.0.0" label="2024-08-10" description="v1.0.0" tags={["feature", "breaking"]}>
+  ## New Features
+
+  - Core AI-driven competitor analysis engine.
+  - Automated content outline generator with keyword suggestions.
+  - Integrated AI Writer for draft creation based on outlines.
+
+  ## Breaking Changes
+
+  - Updated API endpoints to `/v1/` prefix. Migrate your integrations.
+
+  ```javascript
+  // Old endpoint
+  fetch('https://api.example.com/analyze');
+
+  // New endpoint
+  fetch('https://api.example.com/v1/analyze');
+  ```
+
+  ## Bug Fixes
+
+  - Initial stability improvements for high-volume usage.
+</Update>
+
+## Upgrade Instructions
+
+Follow these steps to update RankRocket/ContentIQ and apply the latest changes.
+
+<Steps>
+  <Step title="Check Version" icon="check">
+    Log in to your dashboard and navigate to Settings {`>`} About.
+  </Step>
+  <Step title="Backup Data" icon="database">
+    Export your outlines and analyses via the export tool.
+  </Step>
+  <Step title="Run Update" icon="download">
+    Click "Check for Updates" or use the CLI:
+
+    <Tabs>
+      <Tab title="npm" icon="package">
+````bash
+npm update rankrocket-contentiq
+````
+      </Tab>
+      <Tab title="Docker" icon="docker">
+````bash
+docker pull rankrocket/contentiq:latest
+docker restart your-container
+````
+      </Tab>
+    </Tabs>
+  </Step>
+  <Step title="Verify" icon="shield-check">
+    Run a test analysis on a competitor site to confirm everything works.
+  </Step>
+</Steps>
+
+<Callout kind="success">
+  Upgraded successfully? Share your feedback at `https://github.com/rankrocket/contentiq/issues`.
+</Callout>
+
+| Version | Date       | Key Changes                  |
+|---------|------------|------------------------------|
+| v1.2.0  | 2024-10-15 | Trend prediction, AI Writer |
+| v1.1.0  | 2024-09-20 | Bulk outlines, fixes         |
+| v1.0.0  | 2024-08-10 | Initial release              |
